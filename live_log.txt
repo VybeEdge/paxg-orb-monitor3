@@ -554,3 +554,5 @@
 [2026-12-17 02:22:09 UTC] 🔔 ALERT FIRED - WATCH BUY  approaching 3650.10  [alert_id=124824-UP]
 [2026-12-17 02:22:09 UTC] 🔔 ALERT FIRED - WATCH SELL  approaching 3642.80  [alert_id=124824-DN]
 [2026-12-17 02:22:09 UTC] >>> SELL SIGNAL  entry~3642.40  initial stop 3690.30  (1h ATR 15.97, trailing - no fixed target, had_alert=True, trade #1 today)
+[2026-12-17 08:40:58 UTC] Session 124825 range set: 3660.97-3665.30 (ATR15 8.566428571428592, EMA100(1h) 3670.2581944934673) -> active
+[2026-12-17 08:40:59 UTC] Session 124826 range set: 3652.10-3662.40 (ATR15 5.742857142857182, EMA100(1h) 3669.4421159670587) -> active

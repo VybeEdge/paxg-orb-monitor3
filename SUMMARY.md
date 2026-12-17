@@ -1,10 +1,10 @@
 # PAXGUSD ORB - live forward-test summary
-Last updated: 2026-12-17 02:22:09 UTC
+Last updated: 2026-12-17 08:40:59 UTC
 **Walk-forward validated on PAXGUSD's own 7+ month history (70/30 train/test split): trend-following breakout entry with a chandelier trailing stop, no fixed target, no time/trade-count cap. Delta Exchange's estimated round-trip fee is deducted from every trade at close (not a toggle) - train +30.3% CAGR, test +29.0% CAGR, both net of fees. Paper trading only, no real money involved. Checked on a schedule (see workflow) - notification lag applies.**
 ## Early-warning indicator accuracy
 - Alerts fired: 6
-- Resolved so far: 5 (followed by real breakout: 3, not followed: 2)
-- Follow-through rate: 60.0%
+- Resolved so far: 6 (followed by real breakout: 3, not followed: 3)
+- Follow-through rate: 50.0%
 
 ## Trades (paper)
 - Total: 29  |  Wins: 10  |  Losses: 19
