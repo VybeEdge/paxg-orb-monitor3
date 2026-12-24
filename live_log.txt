@@ -606,3 +606,5 @@
 [2026-12-24 09:30:13 UTC] PAPER TRADE CLOSED  SELL entry 3578.10 -> exit 3628.07  result=SL  R=-1.00  (had_alert=False, est. fee $0.0867 on the $100 tier)
 [2026-12-24 09:30:13 UTC] >>> BUY SIGNAL  entry~3627.30  initial stop 3592.27  (1h ATR 11.68, trailing - no fixed target, had_alert=False, trade #1 today)
 [2026-12-24 09:30:14 UTC] Session 124868 range set: 3628.20-3634.40 (ATR15 5.972857142857135, EMA100(1h) 3605.2034893818286) -> active
+[2026-12-24 16:48:05 UTC] Session 124869 range set: 3614.90-3618.80 (ATR15 4.342857142857189, EMA100(1h) 3606.367810404713) -> active
+[2026-12-24 16:48:05 UTC] Session 124870 range set: 3608.10-3612.60 (ATR15 7.178571428571461, EMA100(1h) 3606.8853664780313) -> active
