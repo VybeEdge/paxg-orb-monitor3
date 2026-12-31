@@ -1,69 +1,69 @@
 {
-  "last_bar_time": 1798711020,
+  "last_bar_time": 1798739160,
   "open_trade": {
-    "side": -1,
-    "entry": 3543.1,
-    "init_stop": 3571.342857142857,
-    "stop": 3571.342857142857,
-    "stop_dist": 28.242857142857083,
-    "atr1h": 9.414285714285695,
-    "mfe": 3501.8,
-    "entry_time": "2026-12-30T08:18:00Z",
+    "side": 1,
+    "entry": 3572.2,
+    "init_stop": 3520.567857142857,
+    "stop": 3520.567857142857,
+    "stop_dist": 51.63214285714272,
+    "atr1h": 17.21071428571424,
+    "mfe": 3576.5,
+    "entry_time": "2026-12-31T14:23:00Z",
     "had_alert": false
   },
   "tiers": {
     "100": {
-      "balance": 100.64847707312964,
+      "balance": 99.49299994357624,
       "peak": 111.66153203369322,
       "max_dd_pct": -11.20655677730382,
-      "trades": 36,
+      "trades": 37,
       "wins": 12,
-      "losses": 24,
-      "fees": 5.379687057861162
+      "losses": 25,
+      "fees": 5.5286794166832705
     },
     "1000": {
-      "balance": 1006.4847707312966,
+      "balance": 994.9299994357625,
       "peak": 1116.6153203369324,
       "max_dd_pct": -11.206556777303819,
-      "trades": 36,
+      "trades": 37,
       "wins": 12,
-      "losses": 24,
-      "fees": 53.79687057861162
+      "losses": 25,
+      "fees": 55.2867941668327
     },
     "10000": {
-      "balance": 10064.847707312967,
+      "balance": 9949.299994357625,
       "peak": 11166.15320336933,
       "max_dd_pct": -11.206556777303856,
-      "trades": 36,
+      "trades": 37,
       "wins": 12,
-      "losses": 24,
-      "fees": 537.9687057861162
+      "losses": 25,
+      "fees": 552.867941668327
     }
   },
   "alerts_total": 7,
   "alerts_followed": 4,
   "alerts_not_followed": 3,
-  "trades_total": 36,
+  "trades_total": 37,
   "trades_wins": 12,
-  "trades_losses": 24,
-  "sum_R": 6.352627839771581,
+  "trades_losses": 25,
+  "sum_R": 5.352627839771575,
   "trades_with_alert": 4,
   "wins_with_alert": 0,
-  "trades_without_alert": 32,
+  "trades_without_alert": 33,
   "wins_without_alert": 12,
   "day": "2026-12-31",
-  "trades_today": 0,
-  "session": 124910,
-  "range_high": 3548.8,
-  "range_low": 3543.6,
-  "day_atr": 6.408571428571447,
-  "session_ema": 3559.900686250894,
+  "trades_today": 1,
+  "session": 124912,
+  "range_high": 3553.5,
+  "range_low": 3547.9,
+  "day_atr": 10.009999999999991,
+  "session_ema": 3558.3004124704657,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3550.0,
-    3550.3,
-    3549.8
+    3553.3,
+    3553.9,
+    3554.0
   ]
 }
